@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
-import type { Category, FootballLeague, Match } from '../lib/sportivo';
+import type { Match } from '../lib/sportivo';
 import {
-  FOOTBALL_LEAGUES,
   categories,
   detectFootballLeague,
   formatCountdown,
