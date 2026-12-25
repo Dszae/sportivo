@@ -120,7 +120,6 @@ export class TimstAdapter implements ProviderAdapter {
   async resolvePlayback(id: string, signal?: AbortSignal): Promise<PlaybackResolution> {
     const rawTarget = id.trim();
     let streamUrl: string | null = null;
-    let streamLabel = 'HD Broadcast';
 
     // 1. If id is already a direct stream URL (e.g. https://ehgembxe.cfd/...)
     if (rawTarget.startsWith('https://')) {
@@ -140,7 +139,6 @@ export class TimstAdapter implements ProviderAdapter {
 
       if (found && Array.isArray(found.streams) && found.streams.length > 0) {
         streamUrl = found.streams[0].url;
-        streamLabel = found.streams[0].name || found.name;
       }
     }
 
