@@ -256,5 +256,5 @@ Sportivo exposes clean public endpoints for match schedules and live telemetry:
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE) &copy; 2026 **Dipesh Sapkota**.
+This project is licensed under the MIT License &copy; 2026 **Dipesh Sapkota**.
 All match data and broadcasts belong to their respective rights holders and are indexed via authorized public endpoints.
