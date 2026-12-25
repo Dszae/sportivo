@@ -1,10 +1,6 @@
 # 🏏 Sportivo — Nepal Premier League (NPL) Live Streaming & Real-Time Match Engine
 
 <p align="center">
-  <img src="public/og-image.jpg" alt="Sportivo NPL Live Match Stream by Dipesh Sapkota" width="100%" style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" />
-</p>
-
-<p align="center">
   <strong>Engineered by <a href="https://www.dipeshsapkota7.com.np/">Dipesh Sapkota (@Dszae)</a></strong><br>
   <em>The official, ultra-low latency live cricket streaming hub, live score engine, and automated boundary alert platform for the Nepal Premier League (NPL).</em>
 </p>
@@ -234,7 +230,7 @@ Kathmandu, Nepal
 
 ## 📄 License
 
-This project is licensed under the [ISC License](LICENSE). Built for educational, sports community, and research purposes.
+This project is licensed under the ISC License. Built for educational, sports community, and research purposes.
 
 ---
 
